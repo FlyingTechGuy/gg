@@ -15,7 +15,7 @@ html,
 body {
     width: 100%;
     max-width: 100%;
-    min-height: 100dvh;
+    height: 100%;
     overflow-x: clip;
 }
 
@@ -375,7 +375,7 @@ body {
     padding: 60px;
     background-color: #fff;
     border-radius: 20px;
-    max-width: calc(100% - 180px);
+    max-width: calc(100% - 80px);
 }
 
 .qrCodeTitle {
