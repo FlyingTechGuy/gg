@@ -70,9 +70,9 @@ window.addEventListener("DOMContentLoaded", async () => {
                 status: "Connected"
             });
             console.log("מנגנות התנתקות הופעל");
-            onDisconnect(roomRef).update({
-                status: "Disconnected"
-            });
+            // onDisconnect(roomRef).update({
+            //     status: "Disconnected"
+            // });
             const data = snapshot.val();
             if (data && data.score1 !== undefined && data.score2 !== undefined && data.score3 !== undefined && data.score4 !== undefined) {
                 teamsScore[0] = data.score1;
@@ -491,12 +491,12 @@ async function onPageLoad() {
 
 function startRound() {
     curNumberInd = teamsScore[currentTeam-1];
-    if (curWord == "") {
+    // if (curWord == "") {
         curWord = cardsList[getNextCardInd()][(curNumberInd-1)%8];
         update(roomRef, {
             cur: curWord
         });
-    }
+    // }
     document.getElementById("cardTxt").innerHTML = curWord;
     changeFontSize();
     if (teamsScore[currentTeam-1] != 10 && teamsScore[currentTeam-1] != 21 && teamsScore[currentTeam-1] != 32 && teamsScore[currentTeam-1] != 43) {
