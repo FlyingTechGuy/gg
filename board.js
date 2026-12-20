@@ -62,7 +62,7 @@ function createRoom() {
 
     localStorage.setItem("~lastRoomID", roomId);
 
-    gameLink = `${window.location.origin}/controller.html?room=${roomId}`; //gg/ http://127.0.0.1:5500/controller.html https://flyingtechguy.github.io/gg/controller.html ${window.location.pathname}
+    gameLink = `${window.location.origin}/gg/controller.html?room=${roomId}`; // http://127.0.0.1:5500/controller.html https://flyingtechguy.github.io/gg/controller.html ${window.location.pathname}
     // console.log("Controller Link: ", gameLink);
     // const cardsScreenLink = `${window.location.origin}/cards.html?room=${roomId}`;
 
